@@ -1,1 +1,1 @@
-{"apkUrl":"https://github.com/andykme888/miaotv/releases/download/v2.7.0/miaotv-v2.7.0.apk","notes":"审查清单五项：海报代理防SSRF、首帧按内核记录低置信兜底、后台测速可取消限并发、线路历史绑网络指纹、升级元数据合理性校验","versionCode":87,"versionName":"2.7.0"}
+{"apkUrl":"https://github.com/andykme888/miaotv/releases/download/v2.7.1/miaotv-v2.7.1.apk","notes":"点播流畅：探活测分片速度选最快源、红牛如意优先茶杯狐降权、点播大缓冲、卡顿4秒跳同源换线、下一集提前预加载；直播不动","versionCode":88,"versionName":"2.7.1"}
