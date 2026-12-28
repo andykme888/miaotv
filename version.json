@@ -1,1 +1,1 @@
-{"apkUrl":"https://github.com/andykme888/miaotv/releases/download/v2.6.9/miaotv-v2.6.9.apk","notes":"选集遥控能选了：播放时下键呼出控制条焦点到选集按钮，OK开选集面板；上下键不再换集，左右键快退快进","versionCode":86,"versionName":"2.6.9"}
+{"apkUrl":"https://github.com/andykme888/miaotv/releases/download/v2.7.0/miaotv-v2.7.0.apk","notes":"审查清单五项：海报代理防SSRF、首帧按内核记录低置信兜底、后台测速可取消限并发、线路历史绑网络指纹、升级元数据合理性校验","versionCode":87,"versionName":"2.7.0"}
