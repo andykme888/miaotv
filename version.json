@@ -1,1 +1,1 @@
-{"apkUrl":"https://github.com/andykme888/miaotv/releases/download/v2.7.3/miaotv-v2.7.3.apk","notes":"封面秒加载：http优先+10并发+代理缩略图竞速+预取；新增EXO内核可选（设置选系统/ijk/EXO+硬软解，默认系统）","versionCode":90,"versionName":"2.7.3"}
+{"apkUrl": "https://github.com/andykme888/miaotv/releases/download/v2.7.7/miaotv-v2.7.7.apk", "notes": "点播爱奇艺/虎牙源优先解决卡顿；直播多源合并补线秒开、选台预览自动播放；封面首屏优先；播放转圈修复、选集完整显示", "versionCode": 94, "versionName": "2.7.7"}
