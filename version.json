@@ -1,1 +1,1 @@
-{"apkUrl":"https://github.com/andykme888/miaotv/releases/download/v2.7.2/miaotv-v2.7.2.apk","notes":"点播回系统播放器保能播，ijk只4K/H265/FLV；抗卡靠选最快源+卡顿换线，直播不动","versionCode":89,"versionName":"2.7.2"}
+{"apkUrl":"https://github.com/andykme888/miaotv/releases/download/v2.7.3/miaotv-v2.7.3.apk","notes":"封面秒加载：http优先+10并发+代理缩略图竞速+预取；新增EXO内核可选（设置选系统/ijk/EXO+硬软解，默认系统）","versionCode":90,"versionName":"2.7.3"}
