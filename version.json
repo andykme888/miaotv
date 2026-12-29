@@ -1,1 +1,1 @@
-{"versionCode":105,"versionName":"2.8.8","apkUrl":"https://github.com/andykme888/miaotv/releases/download/v2.8.8/miaotv-v2.8.8.apk","notes":"在线升级提速：三网镜像并行探速、分片并行断点续传、慢源自动切换，包体瘦身"}
+{"versionCode":114,"versionName":"2.9.7","apkUrl":"https://github.com/andykme888/miaotv/releases/download/v2.9.7/miaotv-v2.9.7.apk","notes":"央视无声修复：MP2音轨FFmpeg解码兜底，央视各台出声，去诊断条"}
