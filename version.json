@@ -1,2 +1,1 @@
-{"versionCode":119,"versionName":"2.9.12","apkUrl":"https://github.com/andykme888/miaotv/releases/download/v2.9.12/miaotv-v2.9.12.apk","notes":"央视野广告修复：删广告网关线、可信入口直播、只拒广告黑名单"}
-
+{"versionCode":120,"versionName":"2.9.13","apkUrl":"https://github.com/andykme888/miaotv/releases/download/v2.9.13/miaotv-v2.9.13.apk","notes":"点播缓冲修复：Exo大缓冲、限720p、播放暂停后台网络"}
